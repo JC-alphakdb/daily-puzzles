@@ -48,6 +48,14 @@ These didn't have a single "theme" per day beyond a broad category:
 | 2026-11-26 | 7 | delivery routes & time windows | keyed table of stops + dict of routes | routing / scheduling (each-prior legs, `scan` clock with waits, permutations brute force) |
 | 2026-11-27 | 7 | parsing hotel booking requests | key=value string list → table | text parsing → table (`0:` key-value, `'` signal, `@` protected eval, occupancy, `over` request processing) |
 
+## One-liner days (Format A revived on request, week 8+)
+
+Independent quick questions, no shared dataset, 1-line answers.
+
+| Date | Week | Focus |
+|---|---|---|
+| 2026-12-03 | 8 | mixed one-liners: `maxs`, `vs` digits, clamp `\|`/`&`, month-end via `` `month$ ``, dense rank `?`, `group` inversion, sliding windows `+\:`, `differ`/`cut` RLE, weekday `mod 7`, turning points via `deltas`/`signum`, primes via `mod\:`, Pascal via `\` scan |
+
 ### Observed rotation
 
 Weeks 4 and 5 both cycled through the same 5 category slots in the same
