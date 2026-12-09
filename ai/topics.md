@@ -55,6 +55,13 @@ Independent quick questions, no shared dataset, 1-line answers.
 | Date | Week | Focus |
 |---|---|---|
 | 2026-12-03 | 8 | mixed one-liners: `maxs`, `vs` digits, clamp `\|`/`&`, month-end via `` `month$ ``, dense rank `?`, `group` inversion, sliding windows `+\:`, `differ`/`cut` RLE, weekday `mod 7`, turning points via `deltas`/`signum`, primes via `mod\:`, Pascal via `\` scan |
+| 2026-12-04 | 8 | mixed one-liners, round two: `?`/`max` argmax, `desc distinct`, `2 sv` binary, round-to-multiple `floor`, dict `+` merge, `10 vs`/`sv` palindrome, `@[;0;upper]` title case, `flip reverse` rotation, anagrams via `group asc each`, age via `` `month$ ``/`` `dd$ ``, bracket balance via `sums`, two-sum with `,/:\:`, first Monday via `mod 7`, Collatz with while-scan `{cond}f\`, prime factors via `.z.s` recursion |
+| 2026-12-05 | 8 | mixed one-liners, round three (10 questions): `,'` interleave, `sublist desc`, `.Q.a in` pangram, missing number via sum, `xbar` time buckets, diagonals via `@'`, distinct-so-far via `x?x`, vectorised FizzBuzz, consecutive ranges via `deltas`/`cut`, longest streak via seeded scan reset |
+| 2026-12-07 | 9 | mixed one-liners, round four: vowel count via `in`, `avgs`, `abs deltas`, mode via `desc count each group`, `" " sv reverse`, digital root via converge `/`, identity `=/:`, Caesar via `.Q.a`/`mod`/`@` amend, `group first each string`, max subarray (Kadane) via `{y+0\|x}\` |
+| 2026-12-08 | 9 | mixed one-liners, round five: `cut` chunks, min-max normalise, word count with `except enlist ""`, sorted check, weekdays in range via `mod 7`, values-once via `group`, run-length decode `#'`, max drawdown via `maxs`, spiral order via `.z.s` + `reverse flip`, balance index via `sums` |
+| 2026-12-09 | 9 | mixed one-liners, round six: odd squares, `count each group` on chars, `3 mavg`, last index via `where`, stable two-key sort with `asc` then `iasc`, Hamming `<>`, leap-year rule, quarter via `` `mm$ ``, per-day running total via `differ`/`cut`/`sums each`, Josephus via `rotate` + `/` n times |
+| 2026-12-10 | 9 | mixed one-liners, round seven: triangular `sums`, initials, permutation check via `asc`, dict filter `(where d>n)#d`, histogram via `bin` + `@[;;+;1]`, longest word, next business day via `mod 7`, row/col sums, power set via fold `x,x,\:y`, longest common prefix via `flip`/`distinct`/`mins` |
+| 2026-12-11 | 9 | mixed one-liners, round eight: sign counts, long words filter, dict lookup default via `^` fill, compound growth `prds`, `3#desc` dict, checkerboard `+/:` `mod 2`, stable partition via `iasc` on booleans, `` `minute$ ``, deep flatten `raze/`, spreadsheet column names via while-scan `{0<x}f\` |
 
 ### Observed rotation
 
